@@ -34,6 +34,7 @@ public class Game {
                 System.out.print(gameBoard[i][j].getValue());
             System.out.println();
         }
+        System.out.println();
     }
     public synchronized List<Cell> getFreeCells(){
         List<Cell> freeCells = new ArrayList<>();
