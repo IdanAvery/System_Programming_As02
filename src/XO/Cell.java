@@ -7,9 +7,15 @@ public class Cell {
     private char value;
     private boolean isEmpty;
 
-    public Cell(Cell cell){
+    public Cell(){
         value = '-';
         isEmpty = true;
+    }
+    public Cell(Cell c){
+        this.row = c.getRow();
+        this.col = c.getCol();
+        this.value = c.getValue();
+        this.isEmpty = c.checkIfEmpty();
     }
 
     public int getRow(){return row;}
