@@ -1,5 +1,5 @@
 package Race;
-//Idan Abergel 208055665, Svets Yashenko 323922328
+//Idan Abergel 208055665, Sveta Yashenko 323922328
 
 
 public class Racer implements Runnable {

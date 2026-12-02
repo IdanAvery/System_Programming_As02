@@ -1,5 +1,5 @@
 package XO;
-//Idan Abergel 208055665, Svets Yashenko 323922328
+//Idan Abergel 208055665, Sveta Yashenko 323922328
 
 public class Cell {
     private int row;
@@ -12,4 +12,5 @@ public class Cell {
 
     public int getRow(){return row;}
     public int getCol(){return col;}
+    public void setValue(char val){value = val;}
 }
