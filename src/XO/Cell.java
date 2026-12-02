@@ -5,12 +5,20 @@ public class Cell {
     private int row;
     private int col;
     private char value;
+    private boolean isEmpty;
 
     public Cell(){
         value = '-';
+        isEmpty = true;
     }
 
     public int getRow(){return row;}
     public int getCol(){return col;}
-    public void setValue(char val){value = val;}
+    public boolean checkIfEmpty(){return isEmpty;}
+    public char getValue(){return value;}
+
+    public void setValue(char val){
+        value = val;
+        isEmpty = false;
+    }
 }

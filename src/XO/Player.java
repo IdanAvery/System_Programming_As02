@@ -3,6 +3,18 @@ package XO;
 
 
 public class Player {
+    private boolean isXPlayer;
+
+    public Player(char ch){
+        switch (ch){
+            case 'X':
+                isXPlayer = true; break;
+            case 'O':
+                isXPlayer = false; break;
+            default:
+                System.out.println("Invalid input");
+        }
+    }
 
 }
 
