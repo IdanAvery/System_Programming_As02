@@ -7,7 +7,7 @@ public class Cell {
     private char value;
     private boolean isEmpty;
 
-    public Cell(){
+    public Cell(Cell cell){
         value = '-';
         isEmpty = true;
     }
@@ -21,4 +21,6 @@ public class Cell {
         value = val;
         isEmpty = false;
     }
+    public void setRow(int r){row = r;}
+    public void setCol(int c){col = c;}
 }
