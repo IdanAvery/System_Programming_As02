@@ -4,20 +4,20 @@ package Race;
 public class Track {
     private int finishedRacers = 0;
 
-    public void finished(){
+    public void finished(int id){
         finishedRacers++;
         switch (finishedRacers){
             case 1:
-                System.out.println("Racer " + "finished 1st");
+                System.out.println("Racer " + id + " finished 1st");
                 break;
             case 2:
-                System.out.println("Racer " + "finished 2nd");
+                System.out.println("Racer "+ id + " finished 2nd");
                 break;
             case 3:
-                System.out.println("Racer " + "finished 3rd");
+                System.out.println("Racer "+ id + " finished 3rd");
                 break;
             default:
-                System.out.println("Racer " + "finished " + finishedRacers +"th");
+                System.out.println("Racer " + id + " finished " + finishedRacers +"th");
         }
     }
 }
