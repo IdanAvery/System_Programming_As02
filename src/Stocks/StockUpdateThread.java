@@ -1,4 +1,5 @@
 package Stocks;
+//Idan Abergel 208055665, Sveta Yashenko 323922328
 
 import java.util.Random;
 
